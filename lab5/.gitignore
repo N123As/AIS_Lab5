@@ -1,0 +1,19 @@
+# ваги, чекпоінти й згенеровані ноутбуками файли в репо не кладемо (структура лаби — лише 4 ноутбуки)
+.artifacts/
+.demo_artifacts/
+bert-mrpc/
+bert-mrpc-more/
+*-lora/
+*-lora-adapter/
+*-full/
+*-qlora/
+data/
+runs/
+figures/
+*.csv
+*.json
+*.safetensors
+*.pt
+__pycache__/
+.ipynb_checkpoints/
+.venv/
